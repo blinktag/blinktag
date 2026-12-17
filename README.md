@@ -12,7 +12,7 @@ I've also built iOS apps. **[Aqua Perfect](https://aquaperfect.app/)** brings co
 
 ### Previously
 
-**Superpower** · Built the customer comms and helped move parts of the Node.js backend to event-driven Go services.
+**Superpower** · Built customer comms and helped move the Node.js backend to event-driven Go services.
 
 **[Streamdal](https://github.com/streamdal/streamdal)** · I helped build **[Plumber](https://github.com/streamdal/plumber)**, a CLI for interacting/debugging event-driven systemss. I also wrote Rust libraries to detect and transform sensitive data and built SDKs in Go, Python, and Ruby.
 
